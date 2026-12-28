@@ -117,7 +117,7 @@ function rightHand(array $maze): array
         }
         $seen[$state] = true;
 
-        // направо, прямо, налево, назад
+      
         $moved = false;
         foreach ([1, 0, -1, 2] as $turn) {
             $newDir = turnRobot($dir, $turn);
@@ -173,7 +173,6 @@ function printShort(string $title, array $res): void
     echo "{$title}: {$res['status']}, длина: {$res['moves']}, checks: {$res['checks']}\n";
 }
 
-// Запуск на файле: php robot.php variant-7.txt
 if ($argc > 1) {
     $file = $argv[1];
 
@@ -232,7 +231,6 @@ foreach ($maps as $name => $lines) {
     printShort($name, run($lines));
 }
 
-// Некорректные входы F
 $badMaps = [
     'F1: пустой ввод' => [],
     'F2: разная длина строк' => ['S.G', '####'],
