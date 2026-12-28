@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="XCrRj4ToOME6zZa3jfro">
+    <mxGraphModel dx="1164" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-3" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Начало" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-6" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Ввод карты" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-9" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WeNiXxy2G0W7HiMglxTv-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-11" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-8">
+          <mxGeometry relative="1" x="-0.0833" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Карта корректна" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-15" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-14">
+          <mxGeometry relative="1" x="0.0526" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Сообщение об ошибке" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-18" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Карта корректна" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="500" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Конец" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-19" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-14">
+          <mxGeometry relative="1" x="0.0556" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-23" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Мы в G?" vertex="1">
+          <mxGeometry height="60" width="120" x="640" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="710" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-24" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-30" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Это место уже было?" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="590" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="530" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-31" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-34" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Есть свободные клетки" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-35" edge="1" parent="1" source="WeNiXxy2G0W7HiMglxTv-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WeNiXxy2G0W7HiMglxTv-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WeNiXxy2G0W7HiMglxTv-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#0D0D0D);" value="Шагнуть" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
